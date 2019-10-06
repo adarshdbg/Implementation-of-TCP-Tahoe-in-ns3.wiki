@@ -1,12 +1,12 @@
 Welcome to the Implementation-of-TCP-Tahoe-in-ns3 wiki!
-### WEEK(23 NOV-30 NOV)
+### WEEK 0(23 NOV-30 NOV)
 I started working on the Implementation of TCP Tahoe in ns3.
 
 Download ns-3.23 from(https://www.nsnam.org/releases/ns-3-23/)
 
 Create Public repo on Github for this Project.
 
-### WEEK(1 OCT -6 OCT)
+### WEEK 1(1 OCT -6 OCT)
 
 Read the Paper on the Topic of  Simulation-based Comparisons of Tahoe, Reno, and SACK TCP
 (https://www.icir.org/floyd/papers/sacks.pdf)
