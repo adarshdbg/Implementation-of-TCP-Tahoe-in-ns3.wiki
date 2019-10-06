@@ -1,5 +1,5 @@
 Welcome to the Implementation-of-TCP-Tahoe-in-ns3 wiki!
-### WEEK 0(23 NOV-30 NOV)
+### WEEK 0(23 SEP-30 SEP)
 I started working on the Implementation of TCP Tahoe in ns3.
 
 Download ns-3.23 from(https://www.nsnam.org/releases/ns-3-23/)
