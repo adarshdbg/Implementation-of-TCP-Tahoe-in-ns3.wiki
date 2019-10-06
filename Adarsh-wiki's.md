@@ -1,8 +1,16 @@
 Welcome to the Implementation-of-TCP-Tahoe-in-ns3 wiki!
 ### WEEK(23 NOV-30 NOV)
 I started working on the Implementation of TCP Tahoe in ns3.
+
 Download ns-3.23 from(https://www.nsnam.org/releases/ns-3-23/)
+
 Create Public repo on Github for this Project.
 
 ### WEEK(1 OCT -6 OCT)
 
+Read the Paper on the Topic of  Simulation-based Comparisons of Tahoe, Reno, and SACK TCP
+(https://www.icir.org/floyd/papers/sacks.pdf)
+
+We get from Paper That, Restrictions imposed by the lack of selective recognition TCP implementation, Consolidate selective confirmation into Reno TCP Make minimal changes to the TCP base Congestion control algorithm.
+
+Read the code of TCP Tahoe in ns-3.23 from (ns-allinone-3.23/ns-3.23/src/internet/model/tcp-tahoe.cc)
