@@ -6,7 +6,7 @@ Download ns-3.23 from(https://www.nsnam.org/releases/ns-3-23/)
 
 Create Public repo on Github for this Project.
 
-### WEEK 1(1 OCT -6 OCT)
+### WEEK 1(30 SEP -6 OCT)
 
 Read the Paper on the Topic of  Simulation-based Comparisons of Tahoe, Reno, and SACK TCP
 (https://www.icir.org/floyd/papers/sacks.pdf)
