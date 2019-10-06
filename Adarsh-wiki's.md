@@ -14,3 +14,5 @@ Read the Paper on the Topic of  Simulation-based Comparisons of Tahoe, Reno, and
 We get from Paper That, Restrictions imposed by the lack of selective recognition TCP implementation, Consolidate selective confirmation into Reno TCP Make minimal changes to the TCP base Congestion control algorithm.
 
 Read the code of TCP Tahoe in ns-3.23 from (ns-allinone-3.23/ns-3.23/src/internet/model/tcp-tahoe.cc)
+
+Read the difference between TCP socket_base in ns-3.23 and ns-3.27
