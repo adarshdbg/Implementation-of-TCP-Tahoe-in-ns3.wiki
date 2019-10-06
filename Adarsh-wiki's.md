@@ -15,4 +15,4 @@ We get from Paper That, Restrictions imposed by the lack of selective recognitio
 
 Read the code of TCP Tahoe in ns-3.23 from (ns-allinone-3.23/ns-3.23/src/internet/model/tcp-tahoe.cc)
 
-Read the difference between TCP socket_base in ns-3.23 and ns-3.27
+Read the difference between TCP socket_base code in ns-3.23 and ns-3.27
