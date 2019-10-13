@@ -33,5 +33,9 @@ TCP socket base class-
 
 Connection orientation, sliding window, fast retransmit and recovery, congestion state machine, congestion control interface.
 
-TCP 
+TCP Congestion ops class-
+
+Get ssthresh(get slow start threshold), increasing window, congestion state set, pkts acked.
+
+
 
