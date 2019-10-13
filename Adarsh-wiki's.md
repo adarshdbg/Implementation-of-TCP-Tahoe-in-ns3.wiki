@@ -37,5 +37,8 @@ TCP Congestion ops class-
 
 Get ssthresh(get slow start threshold), increasing window, congestion state set, pkts acked.
 
+Steps to add new TCP extension in ns3
+(https://www.pastepic.xyz/image/whatsapp-image-2019-10-13-25342-pm.SFKed)
+
 
 
