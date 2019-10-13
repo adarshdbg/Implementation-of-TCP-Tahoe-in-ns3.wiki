@@ -27,5 +27,9 @@ It helps to implementation TCP Tahoe in the latest version of ns3.
 From this, I get knowledge about the Implementation of TCP in ns3.In ns3 we have different classes define for any modification in TCP like we have TCP header class, TCP socket class, TCP socket base class, TCP congestion ops class, etc.
 every class has a different function defined in the class like-:
 TCP header-It contains all the prerequisites like-port no, sequence no, etc.
-The two most important classes are defined the first one is TCP socket base class and the Second one is TCP congestion ops class these are important for create new TCP extension.
+The two most important classes are defined the first one is TCP socket base class and the Second one is TCP congestion ops class these are important for creating a new TCP extension.
+TCP socket base class-
+Connection orientation, sliding window, fast retransmit and recovery, congestion state machine, congestion control interface.
+
+TCP 
 
