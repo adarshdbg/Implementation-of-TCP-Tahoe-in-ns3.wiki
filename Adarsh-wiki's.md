@@ -23,3 +23,9 @@ Starting the learning and reading the information for creating a new TCP extensi
 It helps to implementation TCP Tahoe in the latest version of ns3.
 
 (https://vimeo.com/223666358) && (https://slideplayer.com/slide/14693283/)
+
+From this, I get knowledge about the Implementation of TCP in ns3.In ns3 we have different classes define for any modification in TCP like we have TCP header class, TCP socket class, TCP socket base class, TCP congestion ops class, etc.
+every class has a different function defined in the class like-:
+TCP header-It contains all the prerequisites like-port no, sequence no, etc.
+The two most important classes are defined the first one is TCP socket base class and the Second one is TCP congestion ops class these are important for create new TCP extension.
+
