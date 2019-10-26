@@ -47,7 +47,8 @@ and (https://www.youtube.com/watch?v=LeaUlxzBA5Y&t=360s), and read the differenc
 
 TCP Tahoe =Slow start + AI + Fast retransmit
 
-TCP Tahoe FSM =![](https://www.google.com/url?sa=i&source=images&cd=&ved=2ahUKEwijkMfKvrrlAhUUjeYKHXaQBIgQjRx6BAgBEAQ&url=https%3A%2F%2Fdevnull0.com%2F2017%2F12%2F08%2Ftcp-congestion-control%2F&psig=AOvVaw2oijKkL-PRi6TN6Bf5l-aD&ust=1572198369192906)
+TCP Tahoe FSM 
+https://www.google.com/url?sa=i&source=images&cd=&ved=2ahUKEwijkMfKvrrlAhUUjeYKHXaQBIgQjRx6BAgBEAQ&url=https%3A%2F%2Fdevnull0.com%2F2017%2F12%2F08%2Ftcp-congestion-control%2F&psig=AOvVaw2oijKkL-PRi6TN6Bf5l-aD&ust=1572198369192906
 
 
 
